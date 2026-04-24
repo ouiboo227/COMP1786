@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">MHike</string>
+    <string name="hike_name_label">Hike Name *</string>
+    <string name="hike_name_hint">e.g. Snowdon</string>
+    <string name="location_label">Location *</string>
+    <string name="location_hint">e.g. Wales, UK</string>
+    <string name="date_label">Date *</string>
+    <string name="btn_pick_date">Pick Date</string>
+    <string name="parking_available_label">Parking Available *</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="length_label">Length (km) *</string>
+    <string name="length_hint">e.g. 12.5</string>
+    <string name="difficulty_label">Difficulty *</string>
+    <string name="description_label">Description (optional)</string>
+    <string name="description_hint">Any extra info...</string>
+    <string name="duration_label">Estimated Duration (optional)</string>
+    <string name="duration_hint">e.g. 4 hours</string>
+    <string name="trail_type_label">Trail Type (optional)</string>
+    <string name="btn_continue">Continue →</string>
+</resources>

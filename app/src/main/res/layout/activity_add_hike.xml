@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout for the Add Hike screen.
+    This screen allows users to input details about a new hike, including its name,
+    location, date, parking availability, length, difficulty, and more.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9FBE7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Hike Name: Required text input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hike_name_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hike_name_hint"
+            android:inputType="textPersonName"
+            android:importantForAutofill="no"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Location: Required text input for the hike's area -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/location_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/location_hint"
+            android:inputType="textPostalAddress"
+            android:importantForAutofill="no"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Date: Button to trigger a DatePicker -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/date_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <Button
+            android:id="@+id/btnPickDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_pick_date"
+            android:backgroundTint="#A5D6A7"
+            android:textColor="#1B5E20"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Parking: Radio buttons for binary choice -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/parking_available_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <RadioGroup
+            android:id="@+id/rgParking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+            <RadioButton
+                android:id="@+id/rbParkingYes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/yes"/>
+            <RadioButton
+                android:id="@+id/rbParkingNo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/no"/>
+        </RadioGroup>
+
+        <!-- Length: Decimal number input for distance -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/length_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <EditText
+            android:id="@+id/etLength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/length_hint"
+            android:inputType="numberDecimal"
+            android:importantForAutofill="no"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Difficulty: Selection from predefined levels -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/difficulty_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <Spinner
+            android:id="@+id/spinnerDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Description: Multi-line optional info -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/description_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/description_hint"
+            android:inputType="textMultiLine"
+            android:importantForAutofill="no"
+            android:minLines="3"
+            android:gravity="top"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Duration: Optional time estimate -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/duration_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <EditText
+            android:id="@+id/etDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/duration_hint"
+            android:inputType="text"
+            android:importantForAutofill="no"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Trail Type: Selection for trail characteristics -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/trail_type_label"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"/>
+        <Spinner
+            android:id="@+id/spinnerTrailType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Submission: Button to proceed with adding the hike -->
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_continue"
+            android:backgroundTint="#2E7D32"/>
+
+    </LinearLayout>
+</ScrollView>

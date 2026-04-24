@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        input, select { width: 100%; padding: 10px; margin: 8px 0; display: block; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;}
+        button { width: 100%; background-color: #4CAF50; color: white; padding: 14px 20px; border: none; border-radius: 4px; cursor: pointer; }
+    </style>
+</head>
+<body>
+<h2>Add Hike (Hybrid Mode)</h2>
+<input type="text" id="name" placeholder="Hike Name">
+<input type="text" id="location" placeholder="Location">
+<input type="date" id="date">
+<select id="parking">
+    <option value="Yes">Parking Available</option>
+    <option value="No">No Parking</option>
+</select>
+<input type="number" id="length" placeholder="Length (km)">
+<button onclick="submitToAndroid()">SAVE HIKE</button>
+
+<script>
+    function submitToAndroid() {
+        const data = {
+            name: document.getElementById('name').value,
+            location: document.getElementById('location').value,
+            date: document.getElementById('date').value,
+            parking: document.getElementById('parking').value,
+            length: document.getElementById('length').value
+        };
+        // This calls a Kotlin function we will create in Step 3
+        AndroidInterface.sendData(JSON.stringify(data));
+    }
+</script>
+</body>
+</html>
